@@ -102,6 +102,7 @@ Sync AI or real voices to video.
 | [Heygen Lip Sync](https://heygen.com) | Part of HeyGen | Built into avatar platform |
 | [Pika Lip Sync](https://pika.art) | Part of Pika | Integrated feature |
 | [LivePortrait](https://github.com/KwaiVGI/LivePortrait) | Free (open source) | Portrait animation |
+| [Ready Release](https://www.readyrelease.net) | From $179 | Music Shorts, cinematic music videos and performance videos with artist or avatar lip-sync, made by a human creative team for indie and AI artists |
 
 ## Image-to-Video
 
