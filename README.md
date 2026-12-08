@@ -35,6 +35,7 @@ Generate video from text prompts. The core AI video tech.
 | [Genmo](https://genmo.ai) | Freemium | Mochi model | Open weights available. |
 | [PixVerse](https://pixverse.ai) | Freemium | Stylized content | Good for anime/artistic styles. |
 | [Cicadas.ai](https://cicadas.ai) | Credit-based | Shorts/UGC teams comparing models | Multi-model studio (Kling, Veo, Seedance, Wan, Hailuo). One credit balance; price before each generate. |
+| [Kleo AI](https://kleooai.com) | Credit packs from EUR 5; plans from EUR 9/mo | Creating by chat across models | Chat-based studio: Seedance 2.5, Kling 4.0 and Wan 3.0 video, Nano Banana Pro pictures, voice and music; exact credit price before each generation. Also a remote MCP server for Claude and ChatGPT. |
 
 ## AI Avatars & Talking Heads
 
