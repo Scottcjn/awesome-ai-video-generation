@@ -152,6 +152,7 @@ Build video AI into your products.
 | [HeyGen API](https://docs.heygen.com) | Enterprise avatars | Custom integrations |
 | [Sync Labs API](https://docs.synclabs.so) | Lip sync | High-quality sync |
 | [Luma API](https://docs.lumalabs.ai) | Dream Machine | Video generation |
+| [JenVid](https://jenvid.com) | Video + image generation | Multi-model video API (Seedance, Kling, Wan) |
 
 ## Learning Resources
 
