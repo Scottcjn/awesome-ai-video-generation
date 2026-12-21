@@ -71,6 +71,7 @@ Tools specifically built for performance marketing and ad creative.
 | [Munch](https://getmunch.com) | $49-199/mo | Repurposing | Long-form to clips |
 | [Opus Clip](https://opus.pro) | $19-99/mo | Clip extraction | AI picks best moments |
 | [Clout](https://tryclout.ai/) | Paid | Social content creators | AI characters, image/video generation, and faceless video workflows. |
+| [Everygen](https://everygen.ai/ai-ugc-ads) | $9/mo billed annually, $24 monthly | UGC-style ads from a product photo | Pick an AI actor and get a 9:16 ad where the actor holds your product and talks to camera. |
 
 ## Video Editing & Enhancement
 
