@@ -153,6 +153,7 @@ Build video AI into your products.
 | [HeyGen API](https://docs.heygen.com) | Enterprise avatars | Custom integrations |
 | [Sync Labs API](https://docs.synclabs.so) | Lip sync | High-quality sync |
 | [Luma API](https://docs.lumalabs.ai) | Dream Machine | Video generation |
+| [ModelVid API](https://modelvid.com/api-pricing) | Prepaid text-to-video generation | [Quickstart](https://modelvid.com/api-pricing#api-quickstart) |
 
 ## Learning Resources
 
