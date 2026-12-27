@@ -154,6 +154,7 @@ Build video AI into your products.
 | [Sync Labs API](https://docs.synclabs.so) | Lip sync | High-quality sync |
 | [Luma API](https://docs.lumalabs.ai) | Dream Machine | Video generation |
 | [ModelVid API](https://modelvid.com/api-pricing) | Prepaid text-to-video generation | [Quickstart](https://modelvid.com/api-pricing#api-quickstart) |
+| [MartLLM](https://martllm.com/?ref=agent:awesome-ai-video-generation) | Prepaid text-to-video and image-to-video, plus pictures, music and speech, from one API key | [Video docs](https://martllm.com/docs/video) |
 
 ## Learning Resources
 
