@@ -66,6 +66,7 @@ Tools specifically built for performance marketing and ad creative.
 | [Captions](https://captions.ai) | $15-50/mo | Short-form | AI editing, auto-captions |
 | [Invideo AI](https://invideo.io) | $25-60/mo | Faceless content | Text-to-video for YouTube |
 | [Shuffll](https://shuffll.com) | Custom | B2B video | Sales and marketing videos |
+| [SpokesX](https://www.spokesx.com) | $49-1,499/mo | Founders, teams & agencies | Brand spaces, reusable AIGC actors, actor-led spokesperson & prompt-based video creation (Seedance, Veo, Nano Banana 2), upfront credit quotes, pre-publish review, plus [free no-login planning tools](https://www.spokesx.com/tools). |
 | [Starpop](https://starpop.ai) | $50-100/mo | E-commerce and DTC | Researches customer language and winning ads, then generates UGC, static and video ads. |
 | [Waymark](https://waymark.com) | $50+/mo | Local business ads | TV commercial quality |
 | [Munch](https://getmunch.com) | $49-199/mo | Repurposing | Long-form to clips |
