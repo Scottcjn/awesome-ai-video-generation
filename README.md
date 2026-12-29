@@ -35,6 +35,7 @@ Generate video from text prompts. The core AI video tech.
 | [Genmo](https://genmo.ai) | Freemium | Mochi model | Open weights available. |
 | [PixVerse](https://pixverse.ai) | Freemium | Stylized content | Good for anime/artistic styles. |
 | [Cicadas.ai](https://cicadas.ai) | Credit-based | Shorts/UGC teams comparing models | Multi-model studio (Kling, Veo, Seedance, Wan, Hailuo). One credit balance; price before each generate. |
+| [Seedance AI Video Generator](https://www.seeddance.io/) | Freemium | Text- and image-to-video in the browser | Web app for Seedance 2.5 and other video models. 4-30s clips, sign-up bonus credits, no watermark on downloads. |
 
 ## AI Avatars & Talking Heads
 
