@@ -35,6 +35,7 @@ Generate video from text prompts. The core AI video tech.
 | [Genmo](https://genmo.ai) | Freemium | Mochi model | Open weights available. |
 | [PixVerse](https://pixverse.ai) | Freemium | Stylized content | Good for anime/artistic styles. |
 | [Cicadas.ai](https://cicadas.ai) | Credit-based | Shorts/UGC teams comparing models | Multi-model studio (Kling, Veo, Seedance, Wan, Hailuo). One credit balance; price before each generate. |
+| [NanoMaker AI](https://nanomaker.im/video) | Paid; annual plans from $84/year | Generating video from text or images | Generates video from text prompts, reference images, or first and last frames using models such as Seedance, Kling, and Wan. |
 
 ## AI Avatars & Talking Heads
 
